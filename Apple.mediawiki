@@ -17,16 +17,13 @@ Le premier produit d'Apple, l'Apple I, était une carte mère vendue en kit, san
 
 ''' Technologies '''
 
-Depuis l'[[iPhone]] X (2017), Apple propose la reconnaissance faciale [[Face ID]], qui remplace le lecteur d'empreintes Touch ID sur les modèles concernés.
+Apple propose de nombreux technologie innovante telle que l'Apple intelligence, Apple pay et plein d'autre innovation. Il y a notamment la reconnaissance faciale [[Face ID]] depuis l'[[iPhone]] X, présenté le 12 septembre 2017. Le lecteur d'empreintes Touch ID l'avait précédé : il est apparu avec l'iPhone 5s, annoncé le 10 septembre 2013.
 
 
 == Sources ==
-# Vikidia FR, « Apple Inc. » : [[https://fr.vikidia.org/wiki/Apple_Inc]].
-# New World Encyclopedia, « Apple Inc. » : https://www.newworldencyclopedia.org/entry/Apple_Inc.
-# Vikidia EN, « Apple Inc » : https://en.vikidia.org/wiki/Apple_Inc
-# Fnac L'Éclaireur, « L'histoire d'Apple » : https://leclaireur.fnac.com/article/cp33727-lhistoire-dapple-la-marque-a-la-pomme-qui-a-croque-tout-le-monde/
-# Ashley Laoh & Mariam Dee, « It's You Again » (Western Sydney University) : https://student.hca.westernsydney.edu.au/units/wp_102264/wp-content/uploads/2020/10/Ashley_Laoh_Inside_Out.pdf
-# Apple Support, « About Face ID advanced technology » : https://support.apple.com/102381
-# Popular Science, « Apple's new Face ID system uses a sensing strategy that dates back decades » : https://www.popsci.com/apple-face-ID/
-# Wikipedia EN, « Face ID » : https://en.wikipedia.org/wiki/Face_ID
-# LiDAR News, « iPhone Face ID: LiDAR vs. TrueDepth » : https://lidarnews.com/phone-face-id-lidar-truedepth/
+# [https://www.newworldencyclopedia.org/entry/Apple_Inc. New World Encyclopedia, « Apple Inc. »] 
+# [https://appleinsider.com/articles/07/01/10/macworld_apple_drops_computer_from_name_alters_branding_scheme.html AppleInsider, « Macworld: Apple drops 'Computer' from name » (10 janv. 2007)]
+# [https://www.theregister.com/2007/01/10/apple_computer The Register, « Computer takes a back seat at Apple » (10 janv. 2007)]
+# [https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm Apple Inc., Form 10-K, exercice 2025 (SEC)]
+# [https://apple.com/newsroom/2013/09/10Apple-Announces-iPhone-5s-The-Most-Forward-Thinking-Smartphone-in-the-World Apple Newsroom, « Apple Announces iPhone 5s » (10 sept. 2013)]
+# [https://www.apple.com/newsroom/2017/09/the-future-is-here-iphone-x/ Apple Newsroom, « The future is here: iPhone X » (12 sept. 2017)]
