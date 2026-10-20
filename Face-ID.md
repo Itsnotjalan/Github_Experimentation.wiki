@@ -6,7 +6,9 @@ Le mécanisme de cette technologie réside en la projection de plus de 30 000 po
 Avec néanmoins une faible possibilité de 1 sur 1 million, il est possible que quelqu'un d’autre puisse déverrouiller le téléphone avec cette technologie, alors que la probabilité était de 1 sur 50 000 avec la technologie précédente, Touch ID.
 
 Si le téléphone de l'utilisateur reste inactif pendant plus de 48 heures, ou après un redémarrage, dans ce cas seulement le code de déverrouillage sera disponible pour déverrouiller le téléphone.
+
 ===Où sont stockés les données d'analyse de visage===
+
 Toutes les données en relation avec l'analyse du visage sont stockées de manière sécurisée au sein de la Secure Enclave, une zone inaccessible propre aux iPhone. 
 
 ===Les Problèmes===
