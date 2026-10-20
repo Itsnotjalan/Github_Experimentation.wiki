@@ -8,6 +8,12 @@ Avec néanmoins une faible possibilité de 1 sur 1 million, il est possible que 
 Si le téléphone de l'utilisateur reste inactif pendant plus de 48 heures, ou après un redémarrage, dans ce cas seulement le code de déverrouillage sera disponible pour déverrouiller le téléphone.
 ===Où sont stockés les données d'analyse de visage===
 Toutes les données en relation avec l'analyse du visage sont stockées de manière sécurisée au sein de la Secure Enclave, une zone inaccessible propre aux iPhone. 
+
+===Les Problèmes===
+Le système peut être trompé lorsqu'il est confronté à un jumeau. De plus, le système a également été trompé par des proches.
+
+En outre, des utilisateurs asiatiques ont signalé des problèmes avec le système. Ils spéculent qu'il ne peut pas faire la distinction entre les visages asiatiques
           
-sources : {{en}} [https://fr.wikipedia.org/wiki/Face_ID]
+===Sources===
+ {{en}} [https://fr.wikipedia.org/wiki/Face_ID]
           
