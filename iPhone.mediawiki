@@ -6,11 +6,11 @@ L'iPhone est un smartphone créé par l'entreprise américaine Apple. Il a été
 
 '''Fonctionnalités'''
 
-L'iPhone propose plusieurs technologies, comme Face ID pour la reconnaissance faciale, Apple Pay pour les paiements sans contact et l'App Store pour télécharger des applications. Selon les modèles, il dispose également de plusieurs appareils photo, de la 5G et d'un écran OLED.
+L'iPhone propose plusieurs technologies, comme [[Face ID]] pour la reconnaissance faciale, Apple Pay pour les paiements sans contact et l'App Store pour télécharger des applications. Selon les modèles, il dispose également de plusieurs appareils photo, de la 5G et d'un écran OLED.
 
 '''Évolution'''
 
-Depuis 2007, Apple commercialise de nombreuses générations d'iPhone. Chaque nouvelle génération apporte des améliorations au niveau des performances, de la photographie, de l'écran et de la sécurité. L'iPhone est aujourd'hui l'un des produits les plus importants d'Apple.
+Depuis 2007, [[Apple]] commercialise de nombreuses générations d'iPhone. Chaque nouvelle génération apporte des améliorations au niveau des performances, de la photographie, de l'écran et de la sécurité. L'iPhone est aujourd'hui l'un des produits les plus importants d'Apple.
 
 == Sources ==
 
