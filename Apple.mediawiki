@@ -1,6 +1,5 @@
 '''C'est quoi apple ?''' 
-<img width="560" height="360" alt="image" src="https://github.com/user-attachments/assets/42730f20-b068-4478-9903-c4cc389a4fde" /
-align="left" width="250">
+<img width="560" height="360" alt="image" src="https://github.com/user-attachments/assets/42730f20-b068-4478-9903-c4cc389a4fde" /align="left" width="250">
 
 C'est une entreprise américaine fondée le 1er avril 1976 par Steve Jobs, Steve Wozniak et Ronald Wayne. Son siège est à Cupertino, en Californie.
 
