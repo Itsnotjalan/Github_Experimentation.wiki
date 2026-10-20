@@ -7,5 +7,6 @@ Avec néanmoins une faible possibilité de 1 sur 1 million, il est possible que 
 
 Si le téléphone de l'utilisateur reste inactif pendant plus de 48 heures, ou après un redémarrage, dans ce cas seulement le code de déverrouillage sera disponible pour déverrouiller le téléphone.
 Toutes les données en relation avec l'analyse du visage sont stockées de manière sécurisée au sein de la Secure Enclave, une zone inaccessible propre aux iPhone. 
+
 sources : {{en}} [https://fr.wikipedia.org/wiki/Face_ID]
-          {{fr}} [https://support.apple.com/fr-fr/108411]
+          {{en}} [https://support.apple.com/fr-fr/108411]
