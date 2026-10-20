@@ -2,6 +2,6 @@
 
 * [[Apple]] 
 
-* [[Iphone]]
+* [[iPhone]]
 
 * [[Face ID]] 
