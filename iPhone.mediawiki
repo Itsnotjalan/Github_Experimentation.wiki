@@ -1,0 +1,19 @@
+'''C'est quoi l'iPhone ?'''
+
+<img width="680" height="418" alt="image" src="https://github.com/user-attachments/assets/a5b8bbbe-1028-49c2-9333-cfdc0c35736d" align="right" width="250" />
+
+L'iPhone est un smartphone créé par l'entreprise américaine Apple. Il a été présenté par Steve Jobs le 9 janvier 2007 et commercialisé aux États-Unis le 29 juin 2007. Il permet de téléphoner, d'aller sur Internet, de prendre des photos et d'utiliser des applications. Il fonctionne avec le système d'exploitation iOS.
+
+'''Fonctionnalités'''
+
+L'iPhone propose plusieurs technologies, comme Face ID pour la reconnaissance faciale, Apple Pay pour les paiements sans contact et l'App Store pour télécharger des applications. Selon les modèles, il dispose également de plusieurs appareils photo, de la 5G et d'un écran OLED.
+
+'''Évolution'''
+
+Depuis 2007, Apple commercialise de nombreuses générations d'iPhone. Chaque nouvelle génération apporte des améliorations au niveau des performances, de la photographie, de l'écran et de la sécurité. L'iPhone est aujourd'hui l'un des produits les plus importants d'Apple.
+
+== Sources ==
+
+1. Wikipédia, « iPhone »(https://fr.wikipedia.org/wiki/IPhone)
+
+2. Apple, guide d'utilisation de l'iPhone(https://support.apple.com/fr-fr/guide/iphone/)
