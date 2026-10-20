@@ -1,11 +1,14 @@
+<div align="justify>
+
 '''C'est quoi apple ?''' 
+
 <img width="560" height="360" alt="image" src="https://github.com/user-attachments/assets/42730f20-b068-4478-9903-c4cc389a4fde" align="right" width="250">
 
-C'est une entreprise américaine fondée le 1er avril 1976 par Steve Jobs, Steve Wozniak et Ronald Wayne [1]. Elle s'appelait Apple Computer jusqu'au 9 janvier 2007, date où elle a retiré le mot « Computer » de son nom [2]. Son siège est à Cupertino, en Californie.
+C'est une entreprise américaine fondée le 1er avril 1976 par Steve Jobs, Steve Wozniak et Ronald Wayne, établie à Cupertino, en Californie. Elle s'appelait Apple Computer jusqu'au 9 janvier 2007. Ce jour-là, Steve Jobs a annoncé le nouveau nom Apple Inc. pour refléter une activité qui dépasse l'ordinateur.
 
 ''' Produits ''' 
 
-L'entreprise conçoit des ordinateurs, des logiciels et des services. Son produit le plus connu est l'[[iPhone]], présenté le 9 janvier 2007 et commercialisé le 29 juin 2007 [5]. 
+Apple classe ses ventes en cinq catégories : iPhone, Mac, iPad, Wearables/Home/Accessories (objets portés, maison, accessoires) et Services. Pour l'exercice clos en septembre 2025, le chiffre d'affaires total est de 416,2 milliards de dollars. L'[[iPhone]] en représente 209,6 milliards, soit un peu plus de la moitié, et les Services 109,2 milliards. 
 
 ''' Premiers produits '''
 
@@ -15,8 +18,6 @@ Le premier produit d'Apple, l'Apple I, était une carte mère vendue en kit, san
 ''' Technologies '''
 
 Depuis l'[[iPhone]] X (2017), Apple propose la reconnaissance faciale [[Face ID]], qui remplace le lecteur d'empreintes Touch ID sur les modèles concernés.
-
-<img alt="image" src="https://github.com/user-attachments/assets/25d9dc9c-7a58-47da-a61a-a578021c5acb" align="right" >
 
 
 == Sources ==
