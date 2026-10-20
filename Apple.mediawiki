@@ -1,10 +1,31 @@
 '''C'est quoi apple ?''' 
-<img width="560" height="360" alt="image" src="https://github.com/user-attachments/assets/42730f20-b068-4478-9903-c4cc389a4fde" /align="left" width="250">
+<img width="560" height="360" alt="image" src="https://github.com/user-attachments/assets/42730f20-b068-4478-9903-c4cc389a4fde" align="right" width="250">
 
-C'est une entreprise américaine fondée le 1er avril 1976 par Steve Jobs, Steve Wozniak et Ronald Wayne. Son siège est à Cupertino, en Californie.
+C'est une entreprise américaine fondée le 1er avril 1976 par Steve Jobs, Steve Wozniak et Ronald Wayne [1]. Elle s'appelait Apple Computer jusqu'au 9 janvier 2007, date où elle a retiré le mot « Computer » de son nom [2]. Son siège est à Cupertino, en Californie.
 
-== Produits ==
-L'entreprise conçoit des ordinateurs, des logiciels et des services. Son produit le plus vendu est l'[[iPhone]], un smartphone lancé en 2007.
+''' Produits ''' 
 
-== Technologies ==
+L'entreprise conçoit des ordinateurs, des logiciels et des services. Son produit le plus connu est l'[[iPhone]], présenté le 9 janvier 2007 et commercialisé le 29 juin 2007 [5]. 
+
+''' Premiers produits '''
+
+Le premier produit d'Apple, l'Apple I, était une carte mère vendue en kit, sans clavier, écran ni boîtier. Il est mis en vente en juillet 1976 à 666,66 dollars [2]. Le Macintosh, lancé en 1984, popularise la souris et l'interface graphique [1].
+
+
+''' Technologies '''
+
 Depuis l'[[iPhone]] X (2017), Apple propose la reconnaissance faciale [[Face ID]], qui remplace le lecteur d'empreintes Touch ID sur les modèles concernés.
+
+<img alt="image" src="https://github.com/user-attachments/assets/25d9dc9c-7a58-47da-a61a-a578021c5acb" align="right" >
+
+
+== Sources ==
+# Vikidia FR, « Apple Inc. » : [[https://fr.vikidia.org/wiki/Apple_Inc]].
+# New World Encyclopedia, « Apple Inc. » : https://www.newworldencyclopedia.org/entry/Apple_Inc.
+# Vikidia EN, « Apple Inc » : https://en.vikidia.org/wiki/Apple_Inc
+# Fnac L'Éclaireur, « L'histoire d'Apple » : https://leclaireur.fnac.com/article/cp33727-lhistoire-dapple-la-marque-a-la-pomme-qui-a-croque-tout-le-monde/
+# Ashley Laoh & Mariam Dee, « It's You Again » (Western Sydney University) : https://student.hca.westernsydney.edu.au/units/wp_102264/wp-content/uploads/2020/10/Ashley_Laoh_Inside_Out.pdf
+# Apple Support, « About Face ID advanced technology » : https://support.apple.com/102381
+# Popular Science, « Apple's new Face ID system uses a sensing strategy that dates back decades » : https://www.popsci.com/apple-face-ID/
+# Wikipedia EN, « Face ID » : https://en.wikipedia.org/wiki/Face_ID
+# LiDAR News, « iPhone Face ID: LiDAR vs. TrueDepth » : https://lidarnews.com/phone-face-id-lidar-truedepth/
