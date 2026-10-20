@@ -17,4 +17,4 @@ Le système peut être trompé lorsqu'il est confronté à un jumeau. De plus, l
 En outre, des utilisateurs asiatiques ont signalé des problèmes avec le système. Ils spéculent qu'il ne peut pas faire la distinction entre les visages asiatiques
           
 ===Sources===
- {{en}} [https://fr.wikipedia.org/wiki/Face_ID] wikipédia du face ID
+https://fr.wikipedia.org/wiki/Face_ID wikipédia du face ID
