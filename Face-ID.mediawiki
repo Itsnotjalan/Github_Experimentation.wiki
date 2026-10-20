@@ -24,3 +24,8 @@ En outre, des utilisateurs asiatiques ont signalé des problèmes avec le systè
           
 ===Sources===
 <a href="https://fr.wikipedia.org/wiki/Face_ID"> Face ID</a>
+
+<br/> 
+
+== Sommaire == 
+[[Wiki_Mikròs]]
