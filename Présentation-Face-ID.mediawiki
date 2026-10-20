@@ -1,3 +1,4 @@
+= C'est quoi le Le face id ? =
 Face ID est un procédé, système de reconnaissance faciale et logiciel propriétaire imaginé et réalisé par Apple, est un système de reconnaissance beaucoup plus fiable que le Touch ID. De la même manière que Touch ID, il permet l’authentification des utilisateurs pour le déverrouillage, la possibilité d’effectuer des paiements au sein de magasins d’applications tels sont l'App Store et l'iTunes Store, mais également d’effectuer des achats grâce à Apple Pay. 
 
 Le mécanisme de cette technologie réside en la projection de plus de 30 000 points infrarouges sur le visage d’un être humain pour être ensuite capable d’en faire un rendu 3D.
