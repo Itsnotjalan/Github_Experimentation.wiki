@@ -9,5 +9,5 @@ Si le téléphone de l'utilisateur reste inactif pendant plus de 48 heures, ou a
 Toutes les données en relation avec l'analyse du visage sont stockées de manière sécurisée au sein de la Secure Enclave, une zone inaccessible propre aux iPhone. 
 
 
-sources : -Wikipédia
-          -site Apple
+sources : -{{en}} [https://fr.wikipedia.org/wiki/Face_ID]
+          -{{fr}} [https://support.apple.com/fr-fr/108411]
